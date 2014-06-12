@@ -12,3 +12,19 @@ A couple of things which may be related:
 - E.g. on OSX: 
 Go to System Preferences -> Network, and make a new setup called NetMusic. Delete Ethernet, Bluetooth, FireWire, leaving WiFi as the only available connection. Go to "Advanced", and in the WiFi panel, check that your preferred WiFi network is on top of the list. In the TCP/IP panel, set Configure IPv4 to DHCP, and Configure IPv6 to automatic. 
 - If you use a dedicated wifi router, you can also choose a fixed IP number for every participant, and use those.
+
+-------
+A similar issue seems to involve connection problems. In a two person setup, it manifests like this: 
+Peer 1 will see himself and Peer 2, who will see only herself. Peer 1 will get the following error:
+
+```
+caught exception in primitive NetAddr:sendMsg
+ERROR: send_to: No route to hostERROR: Primitive '_NetAddr_SendMsg' failed.
+Failed.
+```
+
+We experience this in BEER sometimes using our battery powered TP-Link router. I'm not sure if it happens with ad hoc wireless networks. We solved it by Peer 2 going into network preferences and selecting 'renew DHCP lease'. This seemed to sort out the connection issues. Not sure why it happened initially.
+
+-------
+
+In general we have found hard configured setups (with manually configured addresses, etc.) using a switch to be the most reliable.
