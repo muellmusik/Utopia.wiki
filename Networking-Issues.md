@@ -28,3 +28,7 @@ We experience this in BEER sometimes using our battery powered TP-Link router. I
 -------
 
 In general we have found hard configured setups (with manually configured addresses, etc.) using a switch to be the most reliable.
+
+-------
+
+Apparently you can set service order in network preferences on OSX, so prioritise wifi or ethernet. I haven't tested, but this may help. 
