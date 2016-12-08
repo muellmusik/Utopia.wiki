@@ -7,11 +7,11 @@ A couple of things which may be related:
 * I think in some cases machines may not be configured to accept broadcast messages or (more likely) run into problems because of subnet mask issues.
 
 * Possible solutions: 
-- If possible, bring your own well-configured portable wifi router. 
-- Make a dedicated network music setup, and switch to that for performances.
-- E.g. on OSX: 
+    * If possible, bring your own well-configured portable wifi router. 
+    * Make a dedicated network music setup, and switch to that for performances.
+        * E.g. on OSX: 
 Go to System Preferences -> Network, and make a new setup called NetMusic. Delete Ethernet, Bluetooth, FireWire, leaving WiFi as the only available connection. Go to "Advanced", and in the WiFi panel, check that your preferred WiFi network is on top of the list. In the TCP/IP panel, set Configure IPv4 to DHCP, and Configure IPv6 to automatic. 
-- If you use a dedicated wifi router, you can also choose a fixed IP number for every participant, and use those.
+    * If you use a dedicated wifi router, you can also choose a fixed IP number for every participant, and use those.
 
 -------
 A similar issue seems to involve connection problems. In a two person setup, it manifests like this: 
