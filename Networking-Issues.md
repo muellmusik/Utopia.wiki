@@ -32,3 +32,7 @@ In general we have found hard configured setups (with manually configured addres
 -------
 
 Apparently you can set service order in network preferences on OSX, so prioritise wifi or ethernet. I haven't tested, but this may help. 
+
+-------
+
+Occasionally you may get endless streams of ```Peer Name rejoined the Utopia```. (We saw this recently with a Windows machine.) This seems to be caused by multiple sclang instances sending the same hail from different ports ('zombie' sclangs seem possible, at least on Windows). Quitting them from Task Manager (or equivalent) solves it.
